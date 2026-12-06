@@ -255,7 +255,8 @@ body {
 
 ## OUTPUT:
 
-![Screenshot of The Silent Horizon book cover website](assets/images/website-screenshot.png)
+<img width="555" height="837" alt="Cover Page" src="https://github.com/user-attachments/assets/872f2a48-70f5-45f0-b59d-b7c5b50ceaf0" />
+
 
 
 ## RESULT:
