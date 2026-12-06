@@ -1,5 +1,6 @@
-# Ex.06 Book Front Cover Page Design
-## Date:
+# Ex 03 Book Front Cover Page Design
+## Date: 06-12-2026
+## Reg No: 26015012
 
 ## AIM:
 To design a book front cover page using HTML and CSS.
